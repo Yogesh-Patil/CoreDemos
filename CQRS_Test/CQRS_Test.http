@@ -1,0 +1,6 @@
+@CQRS_Test_HostAddress = http://localhost:5023
+
+GET {{CQRS_Test_HostAddress}}/welcome/
+Accept: application/json
+
+###
